@@ -1,0 +1,6 @@
+copy con amostra.csv
+Nome,Email,Telefone
+Ana Silva,ana@email.com,12345-6789
+Bruno Costa,bruno@email.com,98765-4321
+Carlos (Invalido),carlos-sem-arroba.com,55555-5555
+Daniela,daniela@email.com,11111-1111,Campo Extra
